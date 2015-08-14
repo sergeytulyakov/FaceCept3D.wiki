@@ -5,6 +5,7 @@ FaceCept3D is a real-time 3D face analysis and recognition framework. Is is able
 ![Head Pose estimation Examples](https://github.com/sergeytulyakov/FaceCept3D/blob/master/docs/home/HalfHeadPoseEstimationExamples.jpg)
 
 Moreover, FaceCept3D recognized facial expression even for highly non-frontal head poses
+
 ![Facial Expression Recognition](https://github.com/sergeytulyakov/FaceCept3D/blob/master/docs/home/FacialExpressionRecognition.jpg)
 
 
