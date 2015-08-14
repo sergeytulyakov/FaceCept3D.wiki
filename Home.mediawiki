@@ -1,5 +1,7 @@
 Welcome to the FaceCept3D wiki!
 
+Example page
+
 {{#evt:
 service=youtube
 |id=https://www.youtube.com/watch?v=pSsYTj9kCHE
