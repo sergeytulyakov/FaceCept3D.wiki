@@ -31,3 +31,18 @@ The processing result is stored in the following way:
     storage->Set("OriginalCloud", cloudObject);
 
 This way, processors do not know anything about each other and the rest of the processing pipeline. They can only see the common data storage. Therefore the order in which processors are called matters. Grabbers in turn know nothing about the recognition components, their task is to maintain the common storage and call the processors in a predefined order. Processors use recognition components to perform their task.
+
+# Minimalist Pipeline
+
+FaceCept3D components are easily combined with each other. The following is an example of a minimal pipeline:
+
+	int main(int argc, char *argv[])	
+	{
+		KinectSDKGrabber grabber;
+		grabber.AddProcessor(IProcessor::Ptr(new KinectSDKConverterProcessor("Cloud")));
+		grabber.AddProcessor(IProcessor::Ptr(new ShowCloudProcessor("Cloud")));
+		
+		grabber.Start();
+	}
+
+*KinectSDKConverterProcessor* will take the *RawFrames* and convert them into a point cloud. It will put the result in storage with "Cloud" key. *ShowCloudProcessor* will take the cloud using the same key and show it on the screen. The last lines starts the pipeline.
